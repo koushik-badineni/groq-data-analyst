@@ -3,8 +3,10 @@ from groq import Groq
 import streamlit as st
 from groq import Groq
 
-client = Groq(
-    client = Groq(api_key=st.secrets["GROQ_API_KEY"])
+import streamlit as st
+from groq import Groq
+
+client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 )
 def load_csv_as_text(filepath, max_rows=30):
     df = pd.read_csv(filepath)
